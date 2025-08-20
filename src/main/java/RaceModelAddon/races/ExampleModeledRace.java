@@ -1,12 +1,12 @@
 package RaceModelAddon.races;
 
+import RaceModelAddon.exampletensuramodeledrace.models.ExampleModel;
 import com.github.manasmods.tensura.race.Race;
 import com.github.manasmods.tensura.util.JumpPowerHelper;
 import com.mojang.datafixers.util.Pair;
 import com.mojang.math.Vector3d;
 import com.shin.shinstensuraracemodeladdon.IModeledRaces;
 import com.shin.shinstensuraracemodeladdon.Shinstensuraracemodeladdon;
-import com.shin.shinstensuraracemodeladdon.models.ExampleModel;
 import net.minecraft.resources.ResourceLocation;
 import org.jetbrains.annotations.NotNull;
 

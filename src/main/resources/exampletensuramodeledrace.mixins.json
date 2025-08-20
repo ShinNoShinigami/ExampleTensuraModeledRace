@@ -8,7 +8,6 @@
     "LizardmenMixin"
   ],
   "client": [
-    "AddRaceMixin"
   ],
   "injectors": {
     "defaultRequire": 1

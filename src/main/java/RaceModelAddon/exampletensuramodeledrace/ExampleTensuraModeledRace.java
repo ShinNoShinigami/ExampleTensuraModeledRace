@@ -17,7 +17,6 @@ public class ExampleTensuraModeledRace {
 
     public ExampleTensuraModeledRace(FMLJavaModLoadingContext context) {
         IEventBus modEventBus = context.getModEventBus();
-
         MinecraftForge.EVENT_BUS.register(this);
     }
 
