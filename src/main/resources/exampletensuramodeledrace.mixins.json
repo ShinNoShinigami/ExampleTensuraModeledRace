@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "RaceModelAddon.exampletensuramodeledrace.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "exampletensuramodeledrace.refmap.json",
+  "mixins": [
+    "LizardmenMixin"
+  ],
+  "client": [
+    "AddRaceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
